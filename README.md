@@ -38,13 +38,13 @@
 ```bash
 git clone https://github.com/Raghavan2005/spotify-panel-controls.git
 cd spotify-panel-controls
-D=~/.local/share/gnome-shell/extensions/spotify-panel-controls@local
+D=~/.local/share/gnome-shell/extensions/spotify-panel-controls@raghavan2005.github.io
 mkdir -p "$D"
 cp extension.js util.js stylesheet.css metadata.json "$D"/
 ```
 **Log out and back in** — on Wayland GNOME only discovers new extensions at login — then enable it:
 ```bash
-gnome-extensions enable spotify-panel-controls@local
+gnome-extensions enable spotify-panel-controls@raghavan2005.github.io
 ```
 
 ### From extensions.gnome.org

@@ -1,11 +1,11 @@
 {
-  "uuid": "spotify-panel-controls@local",
+  "uuid": "spotify-panel-controls@raghavan2005.github.io",
   "name": "Spotify Panel Controls",
-  "description": "Top-bar Spotify indicator with track info and controls (MPRIS).",
+  "description": "Shows the current Spotify track in the top bar with a popup card: album art, seekable progress bar and playback controls (via MPRIS). Downloads album covers from the image URL Spotify provides and caches them in ~/.cache. Not affiliated with Spotify.",
   "shell-version": [
     "49",
     "50"
   ],
-  "version": 2,
+  "version": 1,
   "url": "https://github.com/Raghavan2005/spotify-panel-controls"
 }
