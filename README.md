@@ -10,13 +10,17 @@
   <img alt="Spotify via MPRIS" src="https://img.shields.io/badge/Spotify-MPRIS-1ed760?logo=spotify&logoColor=white">
 </p>
 
-<!-- SCREENSHOTS: add the three PNGs listed in docs/screenshots/README.md, then delete this comment line and the closing marker below.
+<p align="center">
+  <img src="docs/screenshots/overview.png" alt="Panel item and popup card" width="720">
+</p>
+
 ## Screenshots
 
-| Panel | Popup card | Paused |
+| Panel | Playing | Paused |
 |:--:|:--:|:--:|
-| ![Panel item](docs/screenshots/panel.png) | ![Popup card](docs/screenshots/card.png) | ![Paused state](docs/screenshots/paused.png) |
--->
+| ![Panel item](docs/screenshots/panel.png) | ![Popup card while playing](docs/screenshots/card.png) | ![Popup card while paused](docs/screenshots/paused.png) |
+
+*Screenshots use a demo player with placeholder artwork.*
 
 ## Features
 
